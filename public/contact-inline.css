@@ -1,0 +1,25 @@
+
+ 
+ .custom-nav-link {
+         color: #fff !important; /* Replace with your desired color */
+       }
+       .nav-link {
+         color: #fff !important;
+       }
+       .navbar-nav .nav-link.active,
+       .navbar-nav .nav-link.show {
+         color: #81d742;
+       }
+       .centered-navbar {
+         display: flex;
+         align-items: center;
+       }
+       .navbar-toggler-icon {
+         color: #fff !important; /* Replace with your desired color */
+       }
+       .navbar-toggler {
+         color: #fff !important;
+         background-color: #fff;
+       }
+     
+  

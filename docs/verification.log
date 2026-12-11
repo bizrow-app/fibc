@@ -1,0 +1,15 @@
+/ 200 Finacc Buisness Consulting 3 missing images []
+/financial%20service 200 Financial Business Consulting 10 missing images []
+tab Financial Service true
+tab Taxation Service true
+tab Bpo Service true
+tab Advisory Service true
+/contact 200 Financial Business Consulting 2 missing images []
+locator.click: Timeout 30000ms exceeded.
+Call log:
+[2m  - waiting for locator('.navbar-toggler')[22m
+
+    at /workspace/scratch/a73ad2fc95b7/recovery/test.cjs:28:40 {
+  log: [ "  - waiting for locator('.navbar-toggler')" ],
+  name: 'TimeoutError'
+}
