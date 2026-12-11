@@ -48,7 +48,7 @@ Auro Realty, Rayadurgam, Hyderabad, Ranga Reddy, Telangana, 50008.
                   {"\n                "}
                   <i className={"fa fa-mobile"} aria-hidden={"true"}></i>
                   {"\n                "}
-                  <a href={"tel:+919052004006"}>{"+91 9144686868"}</a>
+                  <a href={"tel:+919144686868"}>{"+91 91 44 68 68 68"}</a>
                   {"\n              "}
                 </li>
                 {"\n            "}
@@ -184,7 +184,7 @@ Auro Realty, Rayadurgam, Hyderabad, Ranga Reddy, Telangana, 50008.\n            
                   {"\n                  "}
                   <i className={"fa fa-mobile"} aria-hidden={"true"}></i>
                   {"\n                  "}
-                  <a href={"tel:+919052004006"}>{"+91 9144686868"}</a>
+                  <a href={"tel:+919144686868"}>{"+91 9144686868"}</a>
                   {"\n                "}
                 </li>
                 {"\n              "}
@@ -320,7 +320,7 @@ Auro Realty, Rayadurgam, Hyderabad, Ranga Reddy, Telangana, 50008.\n            
                   {"\n                "}
                   <i className={"fa fa-mobile"} aria-hidden={"true"}></i>
                   {"\n                "}
-                  <a href={"tel:+919052004006"}>{"+91 9144686868"}</a>
+                  <a href={"tel:+919144686868"}>{"+91 9144686868"}</a>
                   {"\n              "}
                 </li>
                 {"\n            "}
